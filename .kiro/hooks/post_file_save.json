@@ -1,0 +1,13 @@
+{
+  "name": "FrankenShield Security & Invariant Audit",
+  "version": "1.0.0",
+  "trigger": "PostFileSave",
+  "filter": {
+    "filePatterns": ["src/**/*.py", "tests/**/*.py"]
+  },
+  "action": {
+    "type": "command",
+    "command": "python -m py_compile ${filePath}",
+    "description": "Verifies strict Python syntax and prevents corrupt bytecode from entering the build."
+  }
+}

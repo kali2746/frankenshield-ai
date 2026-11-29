@@ -1,0 +1,18 @@
+{
+  "name": "Destructive Command Security Gate",
+  "version": "1.0.0",
+  "trigger": "PreToolUse",
+  "filter": {
+    "tools": ["run_command", "execute_command"]
+  },
+  "action": {
+    "type": "guardrail",
+    "blockedPatterns": [
+      "rm -rf /",
+      "format c:",
+      "drop database",
+      ":(){ :|:& };:"
+    ],
+    "description": "Prevents catastrophic or destructive system operations during agentic execution."
+  }
+}
