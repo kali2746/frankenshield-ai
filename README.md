@@ -88,7 +88,7 @@ Exposed native MCP tool schemas (`mcp:frankenshield`) allowing Kiro agents to di
 ### Installation
 ```bash
 # Clone the public repository
-git clone https://github.com/cep1122/frankenshield-ai.git
+git clone https://github.com/kali2746/frankenshield-ai.git
 cd frankenshield-ai
 
 # Install dependencies
