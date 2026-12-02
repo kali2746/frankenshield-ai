@@ -1,5 +1,6 @@
 # 🧟 FrankenShield AI — Autonomous Cyber-Security Chimera
 > **Official Submission for Kiroween 2026 ($100,000 USD Challenge)**  
+> **Live Working App (Public, Zero Login):** [https://frankenshield-ai.vercel.app](https://frankenshield-ai.vercel.app)  
 > **Category:** Frankenstein (Stitching together seemingly incompatible technologies into an unexpectedly powerful application)  
 > **Bonus Track:** Best Startup Project (IC Neural Systems LLC)  
 > **License:** [Apache 2.0](LICENSE)  
@@ -111,9 +112,10 @@ Open your browser and navigate to: **`http://127.0.0.1:8844`**
 
 ## 🏆 Kiroween 2026 Submission Information
 
-- **Entrant / Team:** IC Neural Systems LLC (Miami, Florida)
+- **Live Working App:** [https://frankenshield-ai.vercel.app](https://frankenshield-ai.vercel.app)
+- **Public Repository:** [https://github.com/kali2746/frankenshield-ai](https://github.com/kali2746/frankenshield-ai)
 - **Organization:** IC Neural Systems LLC (Miami, Florida)
-- **Architect Handle:** `cep1122` / `kali2746` (API Bank AI)
+- **Architect Handle:** `kali2746` (API Bank AI)
 - **Category:** Frankenstein
 - **Bonus Categories:** Best Startup Project ($10,000) & Best Demo ($1,000)
 - **License:** Apache 2.0 (Open Source)
